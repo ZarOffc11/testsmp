@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kontak — SMP Negeri 3 Abiansemal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gray-50 font-inter text-gray-800 overflow-x-hidden">
+
+  <!-- Navbar -->
+  <nav class="navbar fixed w-full top-0 z-50 bg-white/95 backdrop-blur-md shadow-sm transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-20">
+        <a href="index.html" class="flex items-center gap-3 group">
+          <div class="w-12 h-12 bg-blue-700 rounded-xl flex items-center justify-center shadow-lg group-hover:scale-105 transition-transform">
+            <span class="text-white font-poppins font-bold text-xl">3</span>
+          </div>
+          <div class="hidden sm:block">
+            <h1 class="font-poppins font-bold text-lg text-blue-900 leading-tight">SMP Negeri 3</h1>
+            <p class="text-xs text-gray-500 font-medium">Abiansemal</p>
+          </div>
+        </a>
+
+        <div class="hidden md:flex items-center gap-8">
+          <a href="index.html" class="nav-link text-gray-600 hover:text-blue-700 font-medium text-sm transition-colors">Beranda</a>
+          <a href="tentang.html" class="nav-link text-gray-600 hover:text-blue-700 font-medium text-sm transition-colors">Tentang</a>
+          <a href="ekstrakurikuler.html" class="nav-link text-gray-600 hover:text-blue-700 font-medium text-sm transition-colors">Ekstrakurikuler</a>
+          <a href="statistik.html" class="nav-link text-gray-600 hover:text-blue-700 font-medium text-sm transition-colors">Statistik</a>
+          <a href="kontak.html" class="nav-link active text-blue-700 font-semibold text-sm">Kontak</a>
+        </div>
+
+        <button id="menu-toggle" class="md:hidden p-2 rounded-lg hover:bg-gray-100 transition-colors">
+          <i data-lucide="menu" class="w-6 h-6 text-gray-700"></i>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-menu" class="md:hidden hidden bg-white border-t border-gray-100 shadow-lg">
+      <div class="px-4 py-4 space-y-3">
+        <a href="index.html" class="block px-4 py-2 rounded-lg text-gray-600 hover:bg-gray-50 font-medium text-sm">Beranda</a>
+        <a href="tentang.html" class="block px-4 py-2 rounded-lg text-gray-600 hover:bg-gray-50 font-medium text-sm">Tentang</a>
+        <a href="ekstrakurikuler.html" class="block px-4 py-2 rounded-lg text-gray-600 hover:bg-gray-50 font-medium text-sm">Ekstrakurikuler</a>
+        <a href="statistik.html" class="block px-4 py-2 rounded-lg text-gray-600 hover:bg-gray-50 font-medium text-sm">Statistik</a>
+        <a href="kontak.html" class="block px-4 py-2 rounded-lg bg-blue-50 text-blue-700 font-semibold text-sm">Kontak</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Header -->
+  <section class="relative pt-32 pb-20 bg-gradient-to-br from-blue-900 via-blue-800 to-blue-700">
+    <div class="absolute inset-0 opacity-10">
+      <div class="absolute top-0 left-0 w-full h-full" style="background-image: radial-gradient(circle at 2px 2px, white 1px, transparent 0); background-size: 40px 40px;"></div>
+    </div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10" data-aos="fade-up">
+      <div class="flex items-center gap-2 text-blue-200 text-sm mb-4">
+        <a href="index.html" class="hover:text-white transition-colors">Beranda</a>
+        <i data-lucide="chevron-right" class="w-4 h-4"></i>
+        <span class="text-white font-medium">Kontak</span>
+      </div>
+      <h1 class="font-poppins font-bold text-4xl sm:text-5xl text-white">Hubungi Kami</h1>
+      <p class="text-blue-100 mt-4 text-lg max-w-2xl">Kami terbuka untuk segala pertanyaan, masukan, atau informasi lebih lanjut mengenai SMP Negeri 3 Abiansemal.</p>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-2 gap-16">
+        <!-- Contact Info -->
+        <div data-aos="fade-right">
+          <span class="text-blue-600 font-semibold text-sm uppercase tracking-wider">Informasi</span>
+          <h2 class="font-poppins font-bold text-3xl sm:text-4xl text-gray-900 mt-3 mb-8">Detail Kontak</h2>
+          
+          <div class="space-y-6">
+            <div class="flex items-start gap-5 p-6 bg-gray-50 rounded-2xl border border-gray-100 hover:border-blue-200 hover:shadow-lg transition-all group">
+              <div class="w-14 h-14 bg-blue-100 rounded-xl flex items-center justify-center shrink-0 group-hover:bg-blue-600 transition-colors">
+                <i data-lucide="map-pin" class="w-7 h-7 text-blue-600 group-hover:text-white transition-colors"></i>
+              </div>
+              <div>
+                <h3 class="font-poppins font-semibold text-gray-900 mb-1">Alamat</h3>
+                <p class="text-gray-600 leading-relaxed">Br. Sintrig, Desa Sibang Kaja, Kecamatan Abiansemal, Kabupaten Badung, Bali</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-5 p-6 bg-gray-50 rounded-2xl border border-gray-100 hover:border-blue-200 hover:shadow-lg transition-all group">
+              <div class="w-14 h-14 bg-blue-100 rounded-xl flex items-center justify-center shrink-0 group-hover:bg-blue-600 transition-colors">
+                <i data-lucide="mail" class="w-7 h-7 text-blue-600 group-hover:text-white transition-colors"></i>
+              </div>
+              <div>
+                <h3 class="font-poppins font-semibold text-gray-900 mb-1">Email</h3>
+                <p class="text-gray-600">smpn3abs@yahoo.co.id</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-5 p-6 bg-gray-50 rounded-2xl border border-gray-100 hover:border-blue-200 hover:shadow-lg transition-all group">
+              <div class="w-14 h-14 bg-blue-100 rounded-xl flex items-center justify-center shrink-0 group-hover:bg-blue-600 transition-colors">
+                <i data-lucide="school" class="w-7 h-7 text-blue-600 group-hover:text-white transition-colors"></i>
+              </div>
+              <div>
+                <h3 class="font-poppins font-semibold text-gray-900 mb-1">NPSN</h3>
+                <p class="text-gray-600">50101635</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-5 p-6 bg-gray-50 rounded-2xl border border-gray-100 hover:border-blue-200 hover:shadow-lg transition-all group">
+              <div class="w-14 h-14 bg-blue-100 rounded-xl flex items-center justify-center shrink-0 group-hover:bg-blue-600 transition-colors">
+                <i data-lucide="user" class="w-7 h-7 text-blue-600 group-hover:text-white transition-colors"></i>
+              </div>
+              <div>
+                <h3 class="font-poppins font-semibold text-gray-900 mb-1">Kepala Sekolah</h3>
+                <p class="text-gray-600">I Nyoman Ratana</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div data-aos="fade-left">
+          <span class="text-blue-600 font-semibold text-sm uppercase tracking-wider">Kirim Pesan</span>
+          <h2 class="font-poppins font-bold text-3xl sm:text-4xl text-gray-900 mt-3 mb-8">Formulir Kontak</h2>
+          
+          <form id="contact-form" class="bg-gray-50 rounded-2xl p-8 border border-gray-100 shadow-lg">
+            <div class="space-y-6">
+              <div>
+                <label for="nama" class="block text-sm font-medium text-gray-700 mb-2">Nama Lengkap</label>
+                <input type="text" id="nama" name="nama" required placeholder="Masukkan nama Anda" 
+                  class="w-full px-4 py-3 rounded-xl border border-gray-200 bg-white focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all">
+              </div>
+              
+              <div>
+                <label for="email" class="block text-sm font-medium text-gray-700 mb-2">Email</label>
+                <input type="email" id="email" name="email" required placeholder="nama@email.com" 
+                  class="w-full px-4 py-3 rounded-xl border border-gray-200 bg-white focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all">
+              </div>
+              
+              <div>
+                <label for="pesan" class="block text-sm font-medium text-gray-700 mb-2">Pesan</label>
+                <textarea id="pesan" name="pesan" rows="5" required placeholder="Tulis pesan Anda di sini..." 
+                  class="w-full px-4 py-3 rounded-xl border border-gray-200 bg-white focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all resize-none"></textarea>
+              </div>
+              
+              <button type="submit" class="w-full bg-blue-700 text-white font-semibold py-4 rounded-xl hover:bg-blue-800 transition-all shadow-lg hover:shadow-xl flex items-center justify-center gap-2 group">
+                <span>Kirim Pesan</span>
+                <i data-lucide="send" class="w-5 h-5 group-hover:translate-x-1 transition-transform"></i>
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Map -->
+  <section class="pb-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="rounded-2xl overflow-hidden shadow-xl border border-gray-100" data-aos="fade-up">
+        <iframe 
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3944.8!2d115.2!3d-8.6!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zOMKwMzYnMDAuMCJTIDExNcKwMTInMDAuMCJF!5e0!3m2!1sid!2sid!4v1600000000000!5m2!1sid!2sid" 
+          width="100%" 
+          height="450" 
+          style="border:0;" 
+          allowfullscreen="" 
+          loading="lazy" 
+          referrerpolicy="no-referrer-when-downgrade"
+          class="grayscale hover:grayscale-0 transition-all duration-500">
+        </iframe>
+      </div>
+      <p class="text-center text-gray-400 text-sm mt-4">
+        <i data-lucide="map-pin" class="w-4 h-4 inline mr-1"></i>
+        Br. Sintrig, Desa Sibang Kaja, Kecamatan Abiansemal, Kabupaten Badung, Bali
+      </p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-gray-300 py-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid md:grid-cols-4 gap-12 mb-12">
+        <div class="md:col-span-2">
+          <div class="flex items-center gap-3 mb-6">
+            <div class="w-10 h-10 bg-blue-600 rounded-lg flex items-center justify-center">
+              <span class="text-white font-poppins font-bold">3</span>
+            </div>
+            <div>
+              <h3 class="font-poppins font-bold text-white text-lg">SMP Negeri 3 Abiansemal</h3>
+            </div>
+          </div>
+          <p class="text-gray-400 leading-relaxed mb-6 max-w-md">
+            Sekolah menengah pertama negeri yang berdiri sejak 20 November 1984, 
+            berkomitmen mencetak generasi unggul dengan nilai budaya Bali.
+          </p>
+          <div class="flex gap-4">
+            <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-blue-600 transition-colors"><i class="fab fa-facebook-f text-sm"></i></a>
+            <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-blue-600 transition-colors"><i class="fab fa-instagram text-sm"></i></a>
+            <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-blue-600 transition-colors"><i class="fab fa-youtube text-sm"></i></a>
+          </div>
+        </div>
+        <div>
+          <h4 class="font-poppins font-semibold text-white mb-6">Tautan Cepat</h4>
+          <ul class="space-y-3">
+            <li><a href="index.html" class="hover:text-blue-400 transition-colors text-sm">Beranda</a></li>
+            <li><a href="tentang.html" class="hover:text-blue-400 transition-colors text-sm">Tentang</a></li>
+            <li><a href="ekstrakurikuler.html" class="hover:text-blue-400 transition-colors text-sm">Ekstrakurikuler</a></li>
+            <li><a href="statistik.html" class="hover:text-blue-400 transition-colors text-sm">Statistik</a></li>
+            <li><a href="kontak.html" class="hover:text-blue-400 transition-colors text-sm">Kontak</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-poppins font-semibold text-white mb-6">Kontak</h4>
+          <ul class="space-y-4">
+            <li class="flex items-start gap-3 text-sm">
+              <i data-lucide="map-pin" class="w-5 h-5 text-blue-500 shrink-0 mt-0.5"></i>
+              <span>Br. Sintrig, Desa Sibang Kaja, Kec. Abiansemal, Kab. Badung, Bali</span>
+            </li>
+            <li class="flex items-center gap-3 text-sm">
+              <i data-lucide="mail" class="w-5 h-5 text-blue-500 shrink-0"></i>
+              <span>smpn3abs@yahoo.co.id</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="border-t border-gray-800 pt-8 text-center text-sm text-gray-500">
+        <p>&copy; 2026 SMP Negeri 3 Abiansemal. All rights reserved. NPSN: 50101635</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

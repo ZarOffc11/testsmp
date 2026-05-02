@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tentang — SMP Negeri 3 Abiansemal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gray-50 font-inter text-gray-800 overflow-x-hidden">
+
+  <!-- Navbar -->
+  <nav class="navbar fixed w-full top-0 z-50 bg-white/95 backdrop-blur-md shadow-sm transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-20">
+        <a href="index.html" class="flex items-center gap-3 group">
+          <div class="w-12 h-12 bg-blue-700 rounded-xl flex items-center justify-center shadow-lg group-hover:scale-105 transition-transform">
+            <span class="text-white font-poppins font-bold text-xl">3</span>
+          </div>
+          <div class="hidden sm:block">
+            <h1 class="font-poppins font-bold text-lg text-blue-900 leading-tight">SMP Negeri 3</h1>
+            <p class="text-xs text-gray-500 font-medium">Abiansemal</p>
+          </div>
+        </a>
+
+        <div class="hidden md:flex items-center gap-8">
+          <a href="index.html" class="nav-link text-gray-600 hover:text-blue-700 font-medium text-sm transition-colors">Beranda</a>
+          <a href="tentang.html" class="nav-link active text-blue-700 font-semibold text-sm">Tentang</a>
+          <a href="ekstrakurikuler.html" class="nav-link text-gray-600 hover:text-blue-700 font-medium text-sm transition-colors">Ekstrakurikuler</a>
+          <a href="statistik.html" class="nav-link text-gray-600 hover:text-blue-700 font-medium text-sm transition-colors">Statistik</a>
+          <a href="kontak.html" class="nav-link text-gray-600 hover:text-blue-700 font-medium text-sm transition-colors">Kontak</a>
+        </div>
+
+        <button id="menu-toggle" class="md:hidden p-2 rounded-lg hover:bg-gray-100 transition-colors">
+          <i data-lucide="menu" class="w-6 h-6 text-gray-700"></i>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-menu" class="md:hidden hidden bg-white border-t border-gray-100 shadow-lg">
+      <div class="px-4 py-4 space-y-3">
+        <a href="index.html" class="block px-4 py-2 rounded-lg text-gray-600 hover:bg-gray-50 font-medium text-sm">Beranda</a>
+        <a href="tentang.html" class="block px-4 py-2 rounded-lg bg-blue-50 text-blue-700 font-semibold text-sm">Tentang</a>
+        <a href="ekstrakurikuler.html" class="block px-4 py-2 rounded-lg text-gray-600 hover:bg-gray-50 font-medium text-sm">Ekstrakurikuler</a>
+        <a href="statistik.html" class="block px-4 py-2 rounded-lg text-gray-600 hover:bg-gray-50 font-medium text-sm">Statistik</a>
+        <a href="kontak.html" class="block px-4 py-2 rounded-lg text-gray-600 hover:bg-gray-50 font-medium text-sm">Kontak</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Header -->
+  <section class="relative pt-32 pb-20 bg-gradient-to-br from-blue-900 via-blue-800 to-blue-700">
+    <div class="absolute inset-0 opacity-10">
+      <div class="absolute top-0 left-0 w-full h-full" style="background-image: radial-gradient(circle at 2px 2px, white 1px, transparent 0); background-size: 40px 40px;"></div>
+    </div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10" data-aos="fade-up">
+      <div class="flex items-center gap-2 text-blue-200 text-sm mb-4">
+        <a href="index.html" class="hover:text-white transition-colors">Beranda</a>
+        <i data-lucide="chevron-right" class="w-4 h-4"></i>
+        <span class="text-white font-medium">Tentang</span>
+      </div>
+      <h1 class="font-poppins font-bold text-4xl sm:text-5xl text-white">Tentang Sekolah</h1>
+      <p class="text-blue-100 mt-4 text-lg max-w-2xl">Mengenal lebih dekat SMP Negeri 3 Abiansemal, sejarah, visi-misi, dan nilai-nilai yang kami junjung.</p>
+    </div>
+  </section>
+
+  <!-- Sejarah -->
+  <section class="py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-2 gap-16 items-center">
+        <div data-aos="fade-right">
+          <span class="text-blue-600 font-semibold text-sm uppercase tracking-wider">Sejarah Kami</span>
+          <h2 class="font-poppins font-bold text-3xl sm:text-4xl text-gray-900 mt-3 mb-6">Perjalanan SMP Negeri 3 Abiansemal</h2>
+          <div class="space-y-4 text-gray-600 leading-relaxed">
+            <p>
+              SMP Negeri 3 Abiansemal didirikan pada <strong class="text-gray-900">20 November 1984</strong> di Br. Sintrig, Desa Sibang Kaja, 
+              Kecamatan Abiansemal, Kabupaten Badung, Bali. Berawal dari kebutuhan akan sarana pendidikan menengah yang berkualitas 
+              di wilayah Abiansemal, sekolah ini berdiri dengan tekad untuk memberikan pendidikan terbaik bagi generasi muda Bali.
+            </p>
+            <p>
+              Selama lebih dari empat dekade, SMP Negeri 3 Abiansemal telah berkembang menjadi salah satu sekolah menengah pertama 
+              negeri unggulan di Kabupaten Badung. Dengan dukungan tenaga pendidik yang profesional dan fasilitas yang memadai, 
+              sekolah ini terus berinovasi dalam metode pembelajaran sambil tetap melestarikan nilai-nilai budaya Bali.
+            </p>
+            <p>
+              Kini, dengan status akreditasi <strong class="text-gray-900">A (Sangat Baik)</strong> dan didukung oleh ±75–81 tenaga pendidik & staf, 
+              sekolah ini melayani pendidikan bagi ±950–1000 siswa setiap tahunnya, menghasilkan alumni yang berprestasi di tingkat 
+              kabupaten, provinsi, maupun nasional.
+            </p>
+          </div>
+        </div>
+        <div class="relative" data-aos="fade-left">
+          <div class="absolute -inset-4 bg-blue-100 rounded-3xl transform rotate-3"></div>
+          <div class="relative bg-blue-600 rounded-2xl p-8 sm:p-12 text-white shadow-2xl">
+            <div class="grid grid-cols-2 gap-6">
+              <div class="text-center p-4 bg-white/10 rounded-xl backdrop-blur-sm">
+                <div class="text-3xl font-poppins font-bold">1984</div>
+                <div class="text-blue-100 text-sm mt-1">Tahun Berdiri</div>
+              </div>
+              <div class="text-center p-4 bg-white/10 rounded-xl backdrop-blur-sm">
+                <div class="text-3xl font-poppins font-bold">A</div>
+                <div class="text-blue-100 text-sm mt-1">Akreditasi</div>
+              </div>
+              <div class="text-center p-4 bg-white/10 rounded-xl backdrop-blur-sm">
+                <div class="text-3xl font-poppins font-bold">1000+</div>
+                <div class="text-blue-100 text-sm mt-1">Alumni</div>
+              </div>
+              <div class="text-center p-4 bg-white/10 rounded-xl backdrop-blur-sm">
+                <div class="text-3xl font-poppins font-bold">40+</div>
+                <div class="text-blue-100 text-sm mt-1">Tahun Mengabdi</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Visi & Misi -->
+  <section class="py-24 bg-gray-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16" data-aos="fade-up">
+        <span class="text-blue-600 font-semibold text-sm uppercase tracking-wider">Arah dan Tujuan</span>
+        <h2 class="font-poppins font-bold text-3xl sm:text-4xl text-gray-900 mt-3">Visi & Misi</h2>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-8">
+        <div class="bg-white rounded-2xl p-8 sm:p-10 shadow-lg border border-gray-100 hover:shadow-xl transition-shadow" data-aos="fade-up" data-aos-delay="100">
+          <div class="w-14 h-14 bg-blue-100 rounded-xl flex items-center justify-center mb-6">
+            <i data-lucide="eye" class="w-7 h-7 text-blue-600"></i>
+          </div>
+          <h3 class="font-poppins font-bold text-2xl text-gray-900 mb-4">Visi</h3>
+          <p class="text-gray-600 leading-relaxed text-lg">
+            "Terwujudnya insan yang beriman, bertakwa, berakhlak mulia, berprestasi, dan berbudaya Bali 
+            serta mampu bersaing di era global."
+          </p>
+        </div>
+
+        <div class="bg-white rounded-2xl p-8 sm:p-10 shadow-lg border border-gray-100 hover:shadow-xl transition-shadow" data-aos="fade-up" data-aos-delay="200">
+          <div class="w-14 h-14 bg-blue-100 rounded-xl flex items-center justify-center mb-6">
+            <i data-lucide="target" class="w-7 h-7 text-blue-600"></i>
+          </div>
+          <h3 class="font-poppins font-bold text-2xl text-gray-900 mb-4">Misi</h3>
+          <ul class="space-y-3 text-gray-600">
+            <li class="flex items-start gap-3">
+              <span class="w-6 h-6 bg-blue-600 text-white rounded-full flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">1</span>
+              <span>Menyelenggarakan pendidikan berkualitas yang berbasis pada nilai-nilai keagamaan dan budaya Bali.</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="w-6 h-6 bg-blue-600 text-white rounded-full flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">2</span>
+              <span>Mengembangkan potensi akademik dan non-akademik siswa secara optimal.</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="w-6 h-6 bg-blue-600 text-white rounded-full flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">3</span>
+              <span>Membangun karakter siswa yang disiplin, mandiri, dan bertanggung jawab.</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="w-6 h-6 bg-blue-600 text-white rounded-full flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">4</span>
+              <span>Melestarikan dan mengembangkan seni serta budaya Bali dalam kehidupan sekolah.</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="w-6 h-6 bg-blue-600 text-white rounded-full flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">5</span>
+              <span>Meningkatkan kompetensi tenaga pendidik dan kependidikan secara berkelanjutan.</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Nilai Budaya Bali -->
+  <section class="py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16" data-aos="fade-up">
+        <span class="text-blue-600 font-semibold text-sm uppercase tracking-wider">Warisan Leluhur</span>
+        <h2 class="font-poppins font-bold text-3xl sm:text-4xl text-gray-900 mt-3">Nilai Budaya Bali</h2>
+        <p class="text-gray-600 mt-4 max-w-2xl mx-auto">Kami menjunjung tinggi nilai-nilai luhur budaya Bali dalam setiap aspek kehidupan sekolah.</p>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="group p-6 rounded-2xl bg-gradient-to-br from-orange-50 to-orange-100/50 border border-orange-100 hover:shadow-lg transition-all hover:-translate-y-1" data-aos="fade-up" data-aos-delay="0">
+          <div class="w-12 h-12 bg-orange-500 rounded-xl flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+            <i data-lucide="heart-handshake" class="w-6 h-6 text-white"></i>
+          </div>
+          <h3 class="font-poppins font-bold text-lg text-gray-900 mb-2">Tri Hita Karana</h3>
+          <p class="text-gray-600 text-sm leading-relaxed">Harmoni antara manusia dengan Tuhan, sesama manusia, dan alam lingkungan.</p>
+        </div>
+
+        <div class="group p-6 rounded-2xl bg-gradient-to-br from-purple-50 to-purple-100/50 border border-purple-100 hover:shadow-lg transition-all hover:-translate-y-1" data-aos="fade-up" data-aos-delay="100">
+          <div class="w-12 h-12 bg-purple-500 rounded-xl flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+            <i data-lucide="scale" class="w-6 h-6 text-white"></i>
+          </div>
+          <h3 class="font-poppins font-bold text-lg text-gray-900 mb-2">Desa Kala Patra</h3>
+          <p class="text-gray-600 text-sm leading-relaxed">Kesadaran akan tempat, waktu, dan situasi dalam bersikap dan berperilaku.</p>
+        </div>
+
+        <div class="group p-6 rounded-2xl bg-gradient-to-br from-green-50 to-green-100/50 border border-green-100 hover:shadow-lg transition-all hover:-translate-y-1" data-aos="fade-up" data-aos-delay="200">
+          <div class="w-12 h-12 bg-green-500 rounded-xl flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+            <i data-lucide="users" class="w-6 h-6 text-white"></i>
+          </div>
+          <h3 class="font-poppins font-bold text-lg text-gray-900 mb-2">Gotong Royong</h3>
+          <p class="text-gray-600 text-sm leading-relaxed">Semangat kerja sama dan tolong-menolong dalam kebersamaan.</p>
+        </div>
+
+        <div class="group p-6 rounded-2xl bg-gradient-to-br from-blue-50 to-blue-100/50 border border-blue-100 hover:shadow-lg transition-all hover:-translate-y-1" data-aos="fade-up" data-aos-delay="300">
+          <div class="w-12 h-12 bg-blue-500 rounded-xl flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+            <i data-lucide="book-open" class="w-6 h-6 text-white"></i>
+          </div>
+          <h3 class="font-poppins font-bold text-lg text-gray-900 mb-2">Tat Twam Asi</h3>
+          <p class="text-gray-600 text-sm leading-relaxed">Kesadaran bahwa kita adalah satu, saling menghormati dan menghargai.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Kepala Sekolah -->
+  <section class="py-24 bg-blue-900">
+    <div class="max-w-4xl mx-auto px-4 text-center" data-aos="fade-up">
+      <div class="w-20 h-20 bg-white/10 rounded-full flex items-center justify-center mx-auto mb-6">
+        <i data-lucide="user" class="w-10 h-10 text-white"></i>
+      </div>
+      <h2 class="font-poppins font-bold text-3xl text-white mb-2">I Nyoman Ratana</h2>
+      <p class="text-blue-200 text-lg mb-6">Kepala SMP Negeri 3 Abiansemal</p>
+      <p class="text-blue-100 leading-relaxed max-w-2xl mx-auto">
+        "Pendidikan adalah investasi terbesar untuk masa depan bangsa. Kami berkomitmen untuk terus 
+        meningkatkan kualitas pembelajaran dan membentuk karakter siswa yang unggul, berbudaya, 
+        dan siap menghadapi tantangan global."
+      </p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-gray-300 py-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid md:grid-cols-4 gap-12 mb-12">
+        <div class="md:col-span-2">
+          <div class="flex items-center gap-3 mb-6">
+            <div class="w-10 h-10 bg-blue-600 rounded-lg flex items-center justify-center">
+              <span class="text-white font-poppins font-bold">3</span>
+            </div>
+            <div>
+              <h3 class="font-poppins font-bold text-white text-lg">SMP Negeri 3 Abiansemal</h3>
+            </div>
+          </div>
+          <p class="text-gray-400 leading-relaxed mb-6 max-w-md">
+            Sekolah menengah pertama negeri yang berdiri sejak 20 November 1984, 
+            berkomitmen mencetak generasi unggul dengan nilai budaya Bali.
+          </p>
+          <div class="flex gap-4">
+            <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-blue-600 transition-colors"><i class="fab fa-facebook-f text-sm"></i></a>
+            <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-blue-600 transition-colors"><i class="fab fa-instagram text-sm"></i></a>
+            <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-blue-600 transition-colors"><i class="fab fa-youtube text-sm"></i></a>
+          </div>
+        </div>
+        <div>
+          <h4 class="font-poppins font-semibold text-white mb-6">Tautan Cepat</h4>
+          <ul class="space-y-3">
+            <li><a href="index.html" class="hover:text-blue-400 transition-colors text-sm">Beranda</a></li>
+            <li><a href="tentang.html" class="hover:text-blue-400 transition-colors text-sm">Tentang</a></li>
+            <li><a href="ekstrakurikuler.html" class="hover:text-blue-400 transition-colors text-sm">Ekstrakurikuler</a></li>
+            <li><a href="statistik.html" class="hover:text-blue-400 transition-colors text-sm">Statistik</a></li>
+            <li><a href="kontak.html" class="hover:text-blue-400 transition-colors text-sm">Kontak</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-poppins font-semibold text-white mb-6">Kontak</h4>
+          <ul class="space-y-4">
+            <li class="flex items-start gap-3 text-sm">
+              <i data-lucide="map-pin" class="w-5 h-5 text-blue-500 shrink-0 mt-0.5"></i>
+              <span>Br. Sintrig, Desa Sibang Kaja, Kec. Abiansemal, Kab. Badung, Bali</span>
+            </li>
+            <li class="flex items-center gap-3 text-sm">
+              <i data-lucide="mail" class="w-5 h-5 text-blue-500 shrink-0"></i>
+              <span>smpn3abs@yahoo.co.id</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="border-t border-gray-800 pt-8 text-center text-sm text-gray-500">
+        <p>&copy; 2026 SMP Negeri 3 Abiansemal. All rights reserved. NPSN: 50101635</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
